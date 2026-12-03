@@ -7,7 +7,7 @@ public class App {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Hours worked: ");
-        int hoursWorked = scanner.nextInt();
+        double hoursWorked = scanner.nextDouble();
 
         System.out.print("Hourly rate: ");
         double hourlyRate = scanner.nextDouble();
@@ -16,7 +16,7 @@ public class App {
         scanner.close();
     }
 
-    static void salaryCalculator(int hoursWorked, double hourlyRate) {
+    static void salaryCalculator(double hoursWorked, double hourlyRate) {
         double salary = hoursWorked * hourlyRate;
         System.out.println("Salary: " + salary);
     }
